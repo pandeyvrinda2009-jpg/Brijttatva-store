@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brijttatva — Sacred Incense &amp; Dhoop | Mathura</title>
+    <meta name="description" content="Handcrafted cow-dung and botanical incense sticks, dhoop sticks, cones, and devotional pooja kits from Dampier Nagar, Mathura for devotees and yoga centres." />
+    <meta property="og:title" content="Brijttatva — Sacred Incense &amp; Dhoop | Mathura" />
+    <meta property="og:description" content="Pure peaceful fragrances crafted in Dampier Nagar, Mathura for devotees, home mandirs, and yoga centres." />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="css/tokens.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/sections.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <!-- Ambient Rotating Concentric Rings (bilyzna-shop.com.ua signature backdrop) -->
+      <div class="circle-wrapper" aria-hidden="true">
+        <div class="circles-bg">
+          <div class="container">
+            <div class="circles-bg__wrap">
+              <svg class="circles-bg__item circles-bg__item--1"><use href="assets/icons/icons.svg#circles-bg"></use></svg>
+              <svg class="circles-bg__item circles-bg__item--2"><use href="assets/icons/icons.svg#circles-bg"></use></svg>
+              <svg class="circles-bg__item circles-bg__item--3"><use href="assets/icons/icons.svg#circles-bg"></use></svg>
+              <svg class="circles-bg__item circles-bg__item--4"><use href="assets/icons/icons.svg#circles-bg"></use></svg>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Fixed Header -->
+      <header class="header">
+        <div class="container">
+          <div class="header__wrap">
+            <a class="header__logo" href="index.html" aria-label="Brijttatva Home">
+              <svg class="header__logo-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6">
+                <circle cx="18" cy="18" r="15"></circle>
+                <path d="M18 8c3.5 5 5 8.5 5 11.5a5 5 0 0 1-10 0C13 16.5 14.5 13 18 8z"></path>
+                <path d="M18 24.5v4.5"></path>
+              </svg>
+              <span class="header__logo-text">Brijttatva</span>
+            </a>
+
+            <nav class="header__nav" aria-label="Primary navigation">
+              <a class="header__nav-link" href="pages/catalog.html">Shop All</a>
+              <a class="header__nav-link" href="pages/catalog.html?category=incense-sticks">Incense Sticks</a>
+              <a class="header__nav-link" href="pages/catalog.html?category=dhoop-sticks">Dhoop</a>
+              <a class="header__nav-link" href="pages/catalog.html?category=yoga-packs">Yoga &amp; Ashram</a>
+              <a class="header__nav-link" href="pages/about.html">Mathura Craft</a>
+            </nav>
+
+            <div class="control-panel">
+              <button id="search-trigger" class="control-panel__btn" type="button" aria-label="Search blends">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <circle cx="11" cy="11" r="7"></circle>
+                  <path d="M20 20l-3.5-3.5"></path>
+                </svg>
+              </button>
+
+              <a class="control-panel__btn" href="pages/saved.html" aria-label="Saved items">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path>
+                </svg>
+                <span class="control-panel__badge is-empty" data-saved-count>0</span>
+              </a>
+
+              <button id="cart-trigger" class="control-panel__btn" type="button" aria-label="Open cart">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                  <path d="M6 6h15l-1.5 9h-12z"></path>
+                  <circle cx="9" cy="20" r="1.5"></circle>
+                  <circle cx="18" cy="20" r="1.5"></circle>
+                  <path d="M6 6L5 3H2"></path>
+                </svg>
+                <span class="control-panel__badge is-empty" data-cart-count>0</span>
+              </button>
+
+              <button id="menu-btn" class="menu-btn" type="button" aria-label="Toggle navigation menu">
+                <span class="menu-btn__icon"></span>
+                <span class="menu-btn__icon"></span>
+                <span class="menu-btn__icon"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <!-- Fullscreen Navigation Overlay -->
+      <div id="menu-overlay" class="menu-overlay" aria-hidden="true">
+        <div class="container">
+          <div class="menu__row">
+            <div>
+              <div class="menu__block-title">Sacred Catalog</div>
+              <ul class="menu__list">
+                <li>
+                  <a class="link-secondary _lg" href="pages/catalog.html">
+                    <svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg>
+                    <span class="link-secondary__value">All Incense &amp; Dhoop</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="link-secondary _lg" href="pages/catalog.html?category=incense-sticks">
+                    <svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg>
+                    <span class="link-secondary__value">Hand-Rolled Agarbatti</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="link-secondary _lg" href="pages/catalog.html?category=dhoop-sticks">
+                    <svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg>
+                    <span class="link-secondary__value">Cow-Dung Dhoop Sticks</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="link-secondary _lg" href="pages/catalog.html?category=dhoop-cones">
+                    <svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg>
+                    <span class="link-secondary__value">Sambrani &amp; Rose Cones</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="link-secondary _lg" href="pages/catalog.html?category=yoga-packs">
+                    <svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg>
+                    <span class="link-secondary__value">Yoga Centre Packs</span>
+                  </a>
+                </li>
+                <li>
+                  <a class="link-secondary _lg" href="pages/catalog.html?category=pooja-kits">
+                    <svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg>
+                    <span class="link-secondary__value">Sacred Pooja Gift Boxes</span>
+                  </a>
+                </li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="menu__block-title">Explore Brijttatva</div>
+              <ul class="menu__list">
+                <li><a class="link-secondary _lg" href="pages/about.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Our Mathura Heritage</span></a></li>
+                <li><a class="link-secondary _lg" href="pages/blog.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Rituals &amp; Wisdom Journal</span></a></li>
+                <li><a class="link-secondary _lg" href="pages/saved.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Saved Sanctuary Items</span></a></li>
+                <li><a class="link-secondary _lg" href="pages/cart.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Shopping Cart &amp; Checkout</span></a></li>
+                <li><a class="link-secondary _lg" href="pages/contacts.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Dampier Nagar Store &amp; Bulk</span></a></li>
+              </ul>
+            </div>
+
+            <div>
+              <div class="menu__block-title">Dampier Nagar, Mathura</div>
+              <div class="menu__contacts">
+                <p>Brijttatva Sanctuary Store<br />Dampier Nagar, Mathura, UP 281001</p>
+                <a href="tel:+919837042108">+91 98370 42108</a>
+                <a href="mailto:namaste@brijttatva.store">namaste@brijttatva.store</a>
+                <a href="https://www.instagram.com/brijttatva.store?gwpx=N2I1OW83ZjlveWpi" target="_blank" rel="noopener noreferrer" style="color:var(--accent-primary);font-weight:700;">@brijttatva.store</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Storefront Content -->
+      <main class="main-content">
+        <!-- 1. HERO CAROUSEL -->
+        <section class="hero" aria-label="Featured Collections">
+          <div class="container">
+            <div class="hero__slider">
+              <div id="hero-slides" class="hero__slides"></div>
+              <div id="hero-pagination" class="hero__pagination" aria-label="Hero slide pagination"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 2. NEW ARRIVALS CAROUSEL -->
+        <section class="novelties reveal-on-scroll" aria-label="New Arrivals">
+          <div class="container">
+            <div class="novelties__wrap">
+              <h2 class="section-title">Fresh From <span class="italic-low">our Mathura</span> Workshop<span class="title-circle"></span></h2>
+              <a class="btn btn-link-primary" href="pages/catalog.html">
+                <span>View Catalog</span>
+                <span class="icon-box">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </span>
+              </a>
+            </div>
+
+            <div class="novelties__slider-wrapper">
+              <button class="btn-slider-secondary novelties-prev" type="button" aria-label="Previous new arrivals">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 19l-7-7 7-7"/></svg>
+              </button>
+              <button class="btn-slider-secondary btn-slider-secondary--next novelties-next" type="button" aria-label="Next new arrivals">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+              </button>
+              <div id="novelties-track" class="novelties__track"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 3. ASYMMETRIC CATEGORY TILES -->
+        <section class="category-tiles reveal-on-scroll" aria-label="Browse Categories">
+          <div class="container">
+            <h2 class="section-title category-tiles__title">Sacred Aromas <span class="italic-low">for every</span> Ritual<span class="title-circle"></span></h2>
+            <ul id="category-tiles-grid" class="category-tiles__grid"></ul>
+          </div>
+        </section>
+
+        <!-- 4. POPULAR PRODUCTS TABBED SHOPPING SECTION -->
+        <section class="popular reveal-on-scroll" id="shopping-section" aria-label="Popular Offerings">
+          <div class="container">
+            <h2 class="section-title popular__title">Devotee &amp; Shala <span class="italic-low">Favorites</span><span class="title-circle"></span></h2>
+            <div class="popular__tabs-head-wrap">
+              <div id="popular-tabs" class="tabs-slider-buttons" role="tablist">
+                <button class="tabs-slider-buttons__btn _active" type="button" data-tab="best-offers" role="tab"><span>Best Offers</span></button>
+                <button class="tabs-slider-buttons__btn" type="button" data-tab="new-arrivals" role="tab"><span>New Blends</span></button>
+                <button class="tabs-slider-buttons__btn" type="button" data-tab="best-sellers" role="tab"><span>Most Loved</span></button>
+                <button class="tabs-slider-buttons__btn" type="button" data-tab="yoga-ashram" role="tab"><span>Yoga Centres</span></button>
+              </div>
+              <a class="btn btn-link-primary" href="pages/catalog.html">
+                <span>To Catalog</span>
+                <span class="icon-box">
+                  <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </span>
+              </a>
+            </div>
+            <div id="popular-grid" class="popular__row"></div>
+          </div>
+        </section>
+
+        <!-- 5. SECONDARY SPLIT BANNER (#bcd8ea) -->
+        <section class="banner-secondary reveal-on-scroll" aria-label="Yoga Centres and Ashrams">
+          <div class="container">
+            <div class="banner-secondary__wrap">
+              <div class="banner-secondary__block">
+                <img class="banner-secondary__block__img" src="assets/images/banner-yoga.jpg" alt="Sunlit yoga studio burning Brijttatva incense" loading="lazy" />
+              </div>
+              <div class="banner-secondary__block">
+                <div class="banner-secondary__box">
+                  <h2 class="section-title">Calm Spaces <span class="italic-low">for yoga centres &amp;</span> Ashrams</h2>
+                  <p class="banner-secondary__desc">Crafted in Dampier Nagar, Mathura with zero charcoal and pure desi cow dung so your breathwork, dhyana, and daily aarti stay pure and deeply grounding.</p>
+                  <a class="btn btn-primary" href="pages/contacts.html">
+                    <span>Inquire Bulk Supply</span>
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 6. RITUALS & WISDOM JOURNAL -->
+        <section class="articles reveal-on-scroll" aria-label="Rituals and Craft Journal">
+          <div class="container">
+            <div class="articles__wrap">
+              <h2 class="section-title">Notes From <span class="italic-low">Dampier Nagar</span><span class="title-circle"></span></h2>
+              <div class="articles__slider-btn-box">
+                <button class="btn-slider-primary articles-prev" type="button" aria-label="Previous articles">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 19l-7-7 7-7"/></svg>
+                </button>
+                <button class="btn-slider-primary articles-next" type="button" aria-label="Next articles">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div id="articles-track" class="articles__track"></div>
+          </div>
+        </section>
+
+        <!-- 7. DEVOTEE & YOGA TEACHER REVIEWS (#cdeada) -->
+        <section class="feedback reveal-on-scroll" aria-label="Devotee Reviews">
+          <div class="container">
+            <div class="feedback__wrap">
+              <h2 class="section-title">Words From <span class="italic-low">Devotees &amp;</span> Teachers<span class="title-circle"></span></h2>
+              <div class="feedback__slider-btn-box">
+                <button class="btn-slider-primary feedback-prev" type="button" aria-label="Previous reviews">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 19l-7-7 7-7"/></svg>
+                </button>
+                <button class="btn-slider-primary feedback-next" type="button" aria-label="Next reviews">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+            <div id="feedback-track" class="feedback__track"></div>
+          </div>
+        </section>
+
+        <!-- 8. INSTAGRAM COMMUNITY STRIP (#fce9e3 band) -->
+        <section class="instagram reveal-on-scroll" aria-label="Instagram Gallery">
+          <div class="container">
+            <div class="instagram__wrap">
+              <h2 class="section-title">We Are On <span class="italic-low">Instagram</span><span class="title-circle"></span></h2>
+              <div class="instagram__slider-btn-box">
+                <button class="btn-slider-primary instagram-prev" type="button" aria-label="Previous Instagram post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M11 19l-7-7 7-7"/></svg>
+                </button>
+                <button class="btn-slider-primary instagram-next" type="button" aria-label="Next Instagram post">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 5l7 7-7 7"/></svg>
+                </button>
+              </div>
+            </div>
+            <p class="instagram-description">Follow our daily morning aarti blends, hand-rolling batches from Dampier Nagar, and serene yoga corners across Brij.</p>
+            <a class="instagram__slide-insta-link" href="https://www.instagram.com/brijttatva.store?gwpx=N2I1OW83ZjlveWpi" target="_blank" rel="noopener noreferrer">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <rect x="2" y="2" width="20" height="20" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle cx="17.5" cy="6.5" r="1" fill="currentColor"></circle>
+              </svg>
+              <span>@brijttatva.store</span>
+            </a>
+            <div class="instagram__slider-wrap">
+              <div id="instagram-track" class="instagram__track"></div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Footer -->
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__wrap">
+            <div class="footer__about">
+              <div class="footer__block-title">About Brijttatva</div>
+              <p class="footer__text">Brijttatva crafts peaceful, charcoal-free incense sticks, cow-dung dhoop sticks, and sacred pooja kits in Dampier Nagar, Mathura. Serving devotees, home temples, and yoga centres across India.</p>
+            </div>
+
+            <ul class="footer__nav-list">
+              <li class="footer__block-title">Shop</li>
+              <li><a class="link-secondary _sm" href="pages/catalog.html?category=incense-sticks"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Incense Sticks</span></a></li>
+              <li><a class="link-secondary _sm" href="pages/catalog.html?category=dhoop-sticks"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Dhoop Sticks</span></a></li>
+              <li><a class="link-secondary _sm" href="pages/catalog.html?category=dhoop-cones"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Sambrani Cones</span></a></li>
+              <li><a class="link-secondary _sm" href="pages/catalog.html?category=yoga-packs"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Yoga Centre Packs</span></a></li>
+              <li><a class="link-secondary _sm" href="pages/catalog.html?category=pooja-kits"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Pooja Gift Boxes</span></a></li>
+            </ul>
+
+            <ul class="footer__nav-list">
+              <li class="footer__block-title">Information</li>
+              <li><a class="link-secondary _sm" href="pages/about.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Our Mathura Craft</span></a></li>
+              <li><a class="link-secondary _sm" href="pages/blog.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Wisdom Journal</span></a></li>
+              <li><a class="link-secondary _sm" href="pages/saved.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Saved Items</span></a></li>
+              <li><a class="link-secondary _sm" href="pages/cart.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Cart &amp; Checkout</span></a></li>
+              <li><a class="link-secondary _sm" href="pages/contacts.html"><svg class="link-arrow-svg" viewBox="0 0 8 14" fill="currentColor"><path d="M1 1l6 6-6 6"/></svg><span class="link-secondary__value">Bulk &amp; Temple Orders</span></a></li>
+            </ul>
+
+            <ul class="footer__nav-list">
+              <li class="footer__block-title">Contacts</li>
+              <li><span class="footer__text">Dampier Nagar, Mathura, UP 281001</span></li>
+              <li><a class="footer__nav-link" href="tel:+919837042108">+91 98370 42108</a></li>
+              <li><a class="footer__nav-link" href="mailto:namaste@brijttatva.store">namaste@brijttatva.store</a></li>
+              <li><a class="footer__nav-link" href="https://www.instagram.com/brijttatva.store?gwpx=N2I1OW83ZjlveWpi" target="_blank" rel="noopener noreferrer" style="color:var(--accent-primary);">@brijttatva.store</a></li>
+            </ul>
+
+            <ul class="footer__nav-list">
+              <li class="footer__block-title">Sanctuary Hours</li>
+              <li><p class="footer__text">Mon – Sat: 9:00 AM – 7:00 PM</p></li>
+              <li><p class="footer__text">Sunday: 10:00 AM – 3:00 PM</p></li>
+              <li><p class="footer__text">Local Pickup: Dampier Nagar</p></li>
+            </ul>
+          </div>
+
+          <div class="footer__copyright">
+            <p>Brijttatva Mathura &copy; 2026</p>
+            <a href="pages/about.html">Pure Botanical &amp; Cow-Dung Craft</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Search Overlay -->
+    <div id="search-overlay" class="search-overlay" aria-hidden="true">
+      <div class="container">
+        <div class="search-overlay__bar">
+          <input id="search-input" class="search-overlay__input" type="search" placeholder="Search sandalwood, dhoop sticks, tulsi, gift boxes..." aria-label="Search products" />
+          <button id="search-close" class="cart-drawer__close" type="button" aria-label="Close search">&times;</button>
+        </div>
+        <div id="search-results" class="search-overlay__results"></div>
+      </div>
+    </div>
+
+    <!-- Slide-Over Cart Drawer -->
+    <div id="cart-backdrop" class="drawer-backdrop"></div>
+    <aside id="cart-drawer" class="cart-drawer" aria-label="Shopping Cart">
+      <div class="cart-drawer__header">
+        <h2 class="cart-drawer__title">Your Basket</h2>
+        <button id="cart-close" class="cart-drawer__close" type="button" aria-label="Close basket">&times;</button>
+      </div>
+      <div id="cart-drawer-body" class="cart-drawer__body"></div>
+      <div class="cart-drawer__footer">
+        <div class="cart-drawer__summary-row">
+          <span>Subtotal</span>
+          <span id="cart-drawer-subtotal" class="cart-drawer__total">₹0</span>
+        </div>
+        <div class="cart-drawer__actions">
+          <a class="btn btn-primary" href="pages/cart.html">Proceed to Checkout</a>
+          <a class="btn btn-ghost" href="pages/saved.html">View Saved Items</a>
+        </div>
+      </div>
+    </aside>
+
+    <script>window.BRIJ_BASE = '';</script>
+    <script src="js/data.js" defer></script>
+    <script src="js/store.js" defer></script>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

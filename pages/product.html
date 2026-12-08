@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Blend Details | Brijttatva Mathura</title>
+    <meta name="description" content="Explore aromatic notes, burn time, pure cow-dung and botanical composition, and pack sizes from Brijttatva, Mathura." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="../css/tokens.css" />
+    <link rel="stylesheet" href="../css/components.css" />
+    <link rel="stylesheet" href="../css/sections.css" />
+    <link rel="stylesheet" href="../css/pages.css" />
+  </head>
+  <body>
+    <div class="wrapper">
+      <header class="header">
+        <div class="container">
+          <div class="header__wrap">
+            <a class="header__logo" href="../index.html">
+              <svg class="header__logo-mark" viewBox="0 0 36 36" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="18" cy="18" r="15"></circle><path d="M18 8c3.5 5 5 8.5 5 11.5a5 5 0 0 1-10 0C13 16.5 14.5 13 18 8z"></path><path d="M18 24.5v4.5"></path></svg>
+              <span class="header__logo-text">Brijttatva</span>
+            </a>
+            <nav class="header__nav">
+              <a class="header__nav-link" href="catalog.html">Shop All</a>
+              <a class="header__nav-link" href="catalog.html?category=incense-sticks">Incense Sticks</a>
+              <a class="header__nav-link" href="catalog.html?category=dhoop-sticks">Dhoop</a>
+              <a class="header__nav-link" href="catalog.html?category=yoga-packs">Yoga &amp; Ashram</a>
+              <a class="header__nav-link" href="about.html">Mathura Craft</a>
+            </nav>
+            <div class="control-panel">
+              <button id="search-trigger" class="control-panel__btn" type="button" aria-label="Search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg></button>
+              <a class="control-panel__btn" href="saved.html" aria-label="Saved items"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"></path></svg><span class="control-panel__badge is-empty" data-saved-count>0</span></a>
+              <button id="cart-trigger" class="control-panel__btn" type="button" aria-label="Open cart"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 6h15l-1.5 9h-12z"></path><circle cx="9" cy="20" r="1.5"></circle><circle cx="18" cy="20" r="1.5"></circle><path d="M6 6L5 3H2"></path></svg><span class="control-panel__badge is-empty" data-cart-count>0</span></button>
+              <button id="menu-btn" class="menu-btn" type="button" aria-label="Toggle menu"><span class="menu-btn__icon"></span><span class="menu-btn__icon"></span><span class="menu-btn__icon"></span></button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      <div id="menu-overlay" class="menu-overlay" aria-hidden="true"><div class="container"><div class="menu__row"><div><div class="menu__block-title">Sacred Catalog</div><ul class="menu__list"><li><a class="link-secondary _lg" href="catalog.html"><span class="link-secondary__value">All Incense &amp; Dhoop</span></a></li><li><a class="link-secondary _lg" href="saved.html"><span class="link-secondary__value">Saved Items</span></a></li><li><a class="link-secondary _lg" href="cart.html"><span class="link-secondary__value">Cart &amp; Checkout</span></a></li></ul></div><div><div class="menu__block-title">Mathura Studio</div><div class="menu__contacts"><p>Dampier Nagar, Mathura, UP 281001</p><a href="tel:+919837042108">+91 98370 42108</a></div></div></div></div></div>
+
+      <main class="main-content">
+        <div class="container">
+          <nav class="breadcrumbs" aria-label="Breadcrumb">
+            <ol class="breadcrumbs__list">
+              <li><a class="breadcrumbs__link" href="../index.html">Home</a></li>
+              <li class="breadcrumbs__sep">/</li>
+              <li><a class="breadcrumbs__link" href="catalog.html">Catalog</a></li>
+              <li class="breadcrumbs__sep">/</li>
+              <li id="pdp-crumb" class="breadcrumbs__current">Sacred Blend</li>
+            </ol>
+          </nav>
+
+          <div id="pdp-root" class="pdp"></div>
+
+          <section class="popular" style="padding-top:20px;">
+            <h2 class="section-title popular__title">Complementary <span class="italic-low">Blends</span><span class="title-circle"></span></h2>
+            <div id="pdp-related" class="popular__row"></div>
+          </section>
+        </div>
+      </main>
+
+      <footer class="footer">
+        <div class="container">
+          <div class="footer__copyright">
+            <p>Brijttatva · Dampier Nagar, Mathura &copy; 2026</p>
+            <a href="https://www.instagram.com/brijttatva.store?gwpx=N2I1OW83ZjlveWpi" target="_blank" rel="noopener noreferrer">@brijttatva.store</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <div id="search-overlay" class="search-overlay" aria-hidden="true"><div class="container"><div class="search-overlay__bar"><input id="search-input" class="search-overlay__input" type="search" placeholder="Search incense &amp; dhoop..." /><button id="search-close" class="cart-drawer__close" type="button">&times;</button></div><div id="search-results" class="search-overlay__results"></div></div></div>
+    <div id="cart-backdrop" class="drawer-backdrop"></div>
+    <aside id="cart-drawer" class="cart-drawer"><div class="cart-drawer__header"><h2 class="cart-drawer__title">Your Basket</h2><button id="cart-close" class="cart-drawer__close" type="button">&times;</button></div><div id="cart-drawer-body" class="cart-drawer__body"></div><div class="cart-drawer__footer"><div class="cart-drawer__summary-row"><span>Subtotal</span><span id="cart-drawer-subtotal" class="cart-drawer__total">₹0</span></div><div class="cart-drawer__actions"><a class="btn btn-primary" href="cart.html">Proceed to Checkout</a><a class="btn btn-ghost" href="saved.html">View Saved Items</a></div></div></aside>
+
+    <script>window.BRIJ_BASE = '../';</script>
+    <script src="../js/data.js" defer></script>
+    <script src="../js/store.js" defer></script>
+    <script src="../js/main.js" defer></script>
+  </body>
+</html>
